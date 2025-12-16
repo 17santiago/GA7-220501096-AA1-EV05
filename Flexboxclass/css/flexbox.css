@@ -1,0 +1,47 @@
+body{
+    background-color: #175a91;
+    text-align: center;
+    
+    
+    }
+
+.hola {
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 50px;
+  color: rgba(10, 10, 10, 0.884);
+}
+
+
+
+.plato{
+  background: linear-gradient(120deg, #175a91, #1fc7dd,#175a91);
+  font-weight: bold;
+  font-size: xx-large;
+  width: 300px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+
+.plato:hover{
+    transform:scale(1,1) rotate(-3deg);
+    cursor: pointer;
+}
+
+.menu{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    background-color: #070707;
+    padding: 20px;
+    border-radius: 20px;
+    border: #ffffff solid;
+    width: 80%;
+    margin: auto;
+    flex-direction: row;
+}

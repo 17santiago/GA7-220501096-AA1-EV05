@@ -1,0 +1,40 @@
+#title{
+    text-align: center;
+    font-family:cursive;
+    color: rgb(0, 0, 0);
+    background-color: rgba(0, 0, 0, 0.127);
+    margin: 0px;
+    font-size: 120px;
+   border-style: solid;
+   border-radius: 10px;
+}
+h2{
+  color: rgba(255, 0, 0, 0.696);
+  font-family:cursive;
+ }
+
+#img{
+    border-radius: 40px;
+    max-width: 15%;
+    padding: 10px;
+    padding-top: 20px;
+    
+ }
+#lista{
+    display: flex;
+}
+
+body{
+    background-color: bisque;
+    margin: 0px;
+}
+
+table{
+    border-collapse:collapse ;
+    
+}
+
+#tabla{
+    border-radius: 50px;
+}
+

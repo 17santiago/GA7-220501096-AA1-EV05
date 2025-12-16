@@ -1,0 +1,30 @@
+.gallery{
+  display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    background-color: #070707;
+    padding: 20px;
+    border-radius: 20px;
+    
+    width: 80%;
+    margin: auto;
+    flex-direction: row;
+    color: antiquewhite;
+    text-align: center;
+}
+
+.image{
+  background: linear-gradient(200deg, #e64e13, #4e242b,#e64e13);
+  font-weight: bold;
+  font-size: xx-large;
+  width: 300px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.image:hover{
+  transform: scale(2,2);
+    cursor: pointer;
+}

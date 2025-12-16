@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+    
+</head>
+<body style="background-color: rgb(93, 167, 231);">
+
+    <!--TITULO-->
+    <div style="display: flex; align-items: center;  justify-content: center;">
+        <p style="font-family: 'Courier New', Courier, monospace; font-size: 100px;">😶‍🌫️FORMULARIO😶‍🌫️</p>
+    </div>
+
+   
+
+    <!--Formulario-->
+    <div style="display: flex;  justify-content: center;  align-items: center; font-size:xx-large">
+    <form>
+        <div><label>* Nombre de Superhéroe: </label>
+            <input type="text" name="nombreSuper" placeholder="Ej: Mujer Maravilla" required title="El Super Heroe debe tener nombre"></div>
+        <div> <label>Contraseña Secreta: </label>
+            <input type="password" name="clave" placeholder="****"></div>
+        <div> <label>Email de Contacto: </label>
+            <input type="email" name="correo" placeholder="super@heroes.com"></div>
+        <div> <label>Fecha del primer rescate: </label>
+            <input type="date" name="Fecha" required min="2025-09-15" max="2025-09-20"></div>
+        <div> <label>Colro favorito </label>
+            <input type="color" name="correo" placeholder="super@heroes.com"></div>
+        <div> <label>nivel de poder: </label>
+            <input type="range" name="poder" required min="1" max="100" value="30"></div>
+        <div> <label>Sube tu foto del traje </label>
+            <input type="file" name="foto" required></div>
+
+        <div><label>Genero: <select name="genero" id="">
+            <option value="">Seleccionar</option>
+            <option value="F">Mujer</option>
+            <option value="M">Hombre</option>
+            <option value="Otro">Otro</option>
+        </select></label></div>
+        <p>¿Cual es tu elemento principal?</p>
+        <div> 
+            <label ><input type="radio" name="elemento" value="Fuego">Fuego</label>
+            <label ><input type="radio" name="elemento" value="Agua">Agua</label>
+            <label ><input type="radio" name="elemento" value="Aire">Aire</label>
+            <label ><input type="radio" name="elemento" value="Tierra">Tierra</label>
+        </div>
+        <p>Super poderes</p>
+        <div>
+            <label><input type="checkbox" name="poderes" value="volar">Volar</label>
+            <label><input type="checkbox" name="poderes" value="fuerza">Fuerza</label>
+            <label><input type="checkbox" name="poderes" value="velocidad">Velocidad</label>
+            <label><input type="checkbox" name="poderes" value="rayos">Rayos</label>
+            <label><input type="checkbox" name="poderes" value="invisibilidad">invisibilidad</label>
+
+        </div>
+
+
+        <div><button type="submit">Enviar</button><button type="reset">Eliminar</button></div>
+    </form>
+
+    </div>
+</body>
+</html>

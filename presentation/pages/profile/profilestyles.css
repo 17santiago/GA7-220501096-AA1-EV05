@@ -1,0 +1,132 @@
+:root {   
+  --muted: #a73838;   
+}
+/*  INFORMACIÓN DEL PERFIL */
+.sidebar {
+  padding: 20px;
+  border-right: 1px solid #000000;
+  background: linear-gradient(200deg, #282828, #4e242b,#111111);
+  font-size: 25px;
+  color: #3552c6;
+}
+
+
+/* ALIAS */
+
+.alias {
+  color: var(--muted);
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+/* INFO-LISTA */
+.info-list {
+  margin: 12px 0;
+  padding: 0;
+  list-style: none;
+  
+}
+
+.info-list li {
+  padding: 6px 0;
+ 
+  font-size: 14px;
+  color: var(--muted);
+}
+
+
+
+/* BIO */
+
+.bio {
+  font-size: 23px;
+  color: #6b7cbf;
+  line-height: 1.4;
+}
+
+
+/* HABILIDADES */
+
+.abilities{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 10px;
+    color: #6b7cbf;
+    font-size: 20px;
+}
+
+.abilities h3{
+    color: #a73838;
+    
+}
+
+
+
+/* ESTADÍSTICAS */
+.stats-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 10px;
+    
+}
+.stat{
+    margin: 20px;
+    background-color: rgb(81, 45, 39);;
+    padding: 10px;
+    color: #6b7cbf;
+    border-radius: 12px;
+}
+
+/* FRASES CÉLEBRES */
+
+.tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.tag {
+  background: rgb(81, 45, 39);
+  border: 1px solid #eee;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  color: #6b7cbf;
+;
+}
+
+
+h2 {
+  color: var(--muted);
+  font-size: 80px;
+  margin-bottom: 6px;
+}
+
+.container {
+  width: 100%;
+  max-width: 920px;
+  background: rgb(34, 34, 34);
+  border-radius: var(--radius);
+  box-shadow: 8px 6px 18px antiquewhite;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+}
+
+.main {
+  padding: 20px;
+}
+
+
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+
+

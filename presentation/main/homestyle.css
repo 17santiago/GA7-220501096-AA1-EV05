@@ -1,0 +1,94 @@
+
+/* tituos de las secciones */
+
+.titlediv{
+    padding: 80px;
+    margin-left: 30%; 
+    margin-right: 30%; 
+    text-align: center; 
+    color: antiquewhite;
+}
+
+
+
+.titletext {
+  border-radius: 10px;
+  font-size: 50px;
+  background: linear-gradient(200deg, #e64e13, #4e242b,#e64e13);
+  text-align: center;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+/* Seccion de videos */
+.homevideos {
+ 
+  display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-direction: row;
+    
+    padding: 20px;
+    border-radius: 20px;
+    
+    width: 78%;
+    margin: auto;
+    flex-direction: row;
+    color: antiquewhite;
+    text-align: center;
+    
+    font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+
+  
+}
+
+
+/* seccion trajes */
+
+
+
+.trajes {
+ 
+  display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    
+    padding: 20px;
+    border-radius: 20px;
+    
+    width: 78%;
+    margin: auto;
+    flex-direction: row;
+    color: antiquewhite;
+    text-align: center;
+    
+    font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+  
+
+
+  
+}
+
+.imagestrajes{
+  background-color: rgba(218, 165, 32, 0.829);
+  width: auto;
+  padding: 40px;
+  border-radius: 15px;
+  object-fit: contain;
+  
+  
+
+}
